@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450">
+<defs><linearGradient id="c" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3A78B8"/><stop offset="1" stop-color="#E6EEF7"/></linearGradient></defs>
+<rect width="800" height="450" fill="url(#c)"/><rect y="345" width="800" height="105" fill="#1B4B82"/><rect y="345" width="800" height="4" fill="#C9A227"/>
+<polygon points="170,335 630,335 600,370 200,370" fill="#0A1F3D"/><rect x="190" y="318" width="420" height="17" fill="#1B4B82"/><rect x="470" y="285" width="60" height="33" fill="#0A1F3D"/><rect x="495" y="262" width="6" height="23" fill="#0A1F3D"/>
+<text x="400" y="70" font-family="Georgia,serif" font-size="40" fill="#0A1F3D" text-anchor="middle">NAM Atlântico</text>
+<text x="400" y="105" font-family="Georgia,serif" font-size="22" fill="#0A1F3D" text-anchor="middle">A140</text>
+<text x="400" y="425" font-family="Georgia,serif" font-size="14" fill="#C9A227" text-anchor="middle">Ilustração provisória - trocar por foto com crédito</text></svg>
